@@ -1,0 +1,11 @@
+{
+  "name": "Solaris — Núcleo 1.618 · SXcaner",
+  "description": "Plataforma en español de SXcaner con asistente Solaris (Gemini en servidor con modo demo local honesto), Cubo Hexadecimal Matrix de 77 bits, Núcleo Solaris 1.618, Estudio Visual, Enciclopedia Solaris y simulador Agronó.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
